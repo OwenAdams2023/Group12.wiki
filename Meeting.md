@@ -14,6 +14,7 @@
   * Admin Accounts
   * Buyer Accounts
   * Seller Accounts
+* Waiting on approval from Lab on Tuesday
 
 Next Meeting
 * Finish the use cases
