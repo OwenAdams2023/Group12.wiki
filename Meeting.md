@@ -20,10 +20,17 @@ Next Meeting
 * Finish the use cases
 * Assign and finish out the SRS Document
 
-## **01/30/2024 Lab Meeting Time: 6:30 ‐ 7:30** 
+
+## **01/30/24 Lab Meeting Time: 6:30 ‐ 7:30** 
 * Worked on more Use cases
 * Divided up the SRS document so that we can look over it during our meeting on Friday, Feb 2nd.
     * Section 1 -- Ali
     * Section 2 -- Owen 
     * Section 3 -- Nisha
-    * Section 4 -- Destiny
+    * Section 4/5 -- Destiny
+
+
+## **02/02/24 Meeting 2 Time: 3:30 ‐ 7:30** 
+* Talked about Github Push requests.
+* Reviewed all sections of the SRS document, we still have some questions to review in lab on Tuesday.
+* Put all sections on a combined Word Document ready for revision
