@@ -30,7 +30,7 @@ Next Meeting
     * Section 4/5 -- Destiny
 
 
-## **02/02/24 Meeting 2 Time: 3:30 ‐ 7:30** 
+## **02/02/24 Meeting 2 Time: 3:30 ‐ 5:00** 
 * Talked about Github Push requests.
 * Reviewed all sections of the SRS document, we still have some questions to review in lab on Tuesday.
 * Put all sections on a combined Word Document ready for revision
