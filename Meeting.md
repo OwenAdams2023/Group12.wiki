@@ -37,3 +37,7 @@ Next Meeting
 
 ## **02/10/24 Meeting 3 Time: 12:11 - 12:34** 
 * Split up the use stories for diagrams
+* Ali - (Admin) Use Story 2,3,4,5
+* Owen - (Admin) Use Story 1, (Buyer) Use Story 1,2, (Seller) Use Story 1
+* Destiny - (Seller) 2,3,4,5
+* Nisha - (Buyer) Use Story 3,4,5,6
