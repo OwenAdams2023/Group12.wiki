@@ -35,9 +35,9 @@ Next Meeting
 * Reviewed all sections of the SRS document, we still have some questions to review in lab on Tuesday.
 * Put all sections on a combined Word Document ready for revision
 
-## **02/10/24 Meeting 3 Time: 12:11 - 12:34** 
+## **02/10/24 Meeting 3 Time: 12:11 - 1:00** 
 * Split up the use stories for diagrams
-* Ali - (Admin) Use Story 2,3,4,5
-* Owen - (Admin) Use Story 1, (Buyer) Use Story 1,2, (Seller) Use Story 1
-* Destiny - (Seller) 2,3,4,5
-* Nisha - (Buyer) Use Story 3,4,5,6
+    * Ali - (Admin) Use Story 2,3,4,5
+    * Owen - (Admin) Use Story 1, (Buyer) Use Story 1,2, (Seller) Use Story 1
+    * Destiny - (Seller) 2,3,4,5
+    * Nisha - (Buyer) Use Story 3,4,5,6
