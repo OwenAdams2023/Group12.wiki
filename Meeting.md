@@ -34,3 +34,6 @@ Next Meeting
 * Talked about Github Push requests.
 * Reviewed all sections of the SRS document, we still have some questions to review in lab on Tuesday.
 * Put all sections on a combined Word Document ready for revision
+
+## **02/10/24 Meeting 3 Time: 12:11 - 12:34** 
+* Split up the use stories for diagrams
