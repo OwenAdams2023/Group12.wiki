@@ -45,8 +45,8 @@ Next Meeting
 ## **02/13/24 Lab Meeting Time: 18:30 - 19:30**
 * Re-split up work
     * Ali
-         *(Admin) Use Story 2,3,4,5
-         * Admin Use Class Diagram
+        *(Admin) Use Story 2,3,4,5
+        * Admin Use Class Diagram
     * Owen 
         * (Admin) Use Story 1
         * (Buyer) Use Story 1,2
