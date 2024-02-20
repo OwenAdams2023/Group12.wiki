@@ -1,5 +1,5 @@
 # Sprint 1
-## **01/26/24 Week 1 Meeting Time: 15:16 - 16:34** 
+## **01/26/24 Week 1 Meeting || Time: 15:16 - 16:34** 
 * Talked about splitting the Software Requirements Specification
 * Went thought the SR doc and started filling out general ideas for each section
 * Decided on Shoe Store 
@@ -22,7 +22,7 @@ Next Meeting
 * Assign and finish out the SRS Document
 
 
-## **01/30/24 Lab Meeting Time: 18:30 ‐ 19:30** 
+## **01/30/24 Lab Meeting || Time: 18:30 ‐ 19:30** 
 * Worked on more Use cases
 * Divided up the SRS document so that we can look over it during our meeting on Friday, Feb 2nd.
     * Section 1 -- Ali
@@ -31,21 +31,21 @@ Next Meeting
     * Section 4/5 -- Destiny
 
 
-## **02/02/24 Week 2 Meeting Time: 15:30 ‐ 17:00** 
+## **02/02/24 Week 2 Meeting || Time: 15:30 ‐ 17:00** 
 * Talked about Github Push requests.
 * Reviewed all sections of the SRS document, we still have some questions to review in lab on Tuesday.
 * Put all sections on a combined Word Document ready for revision
 
 
 # Sprint 2 
-## **02/10/24 Week 3 Meeting Time: 12:11 - 13:00** 
+## **02/10/24 Week 3 Meeting || Time: 12:11 - 13:00** 
 * Split up the use stories for diagrams
     * Ali - (Admin) Use Story 2,3,4,5
     * Owen - (Admin) Use Story 1, (Buyer) Use Story 1,2, (Seller) Use Story 1
     * Destiny - (Seller) 2,3,4,5
     * Nisha - (Buyer) Use Story 3,4,5,6
 
-## **02/13/24 Lab Meeting Time: 18:30 - 19:30**
+## **02/13/24 Lab Meeting || Time: 18:30 - 19:30**
 * Re-split up work
     * Ali
         * (Admin) Use Story 2,3,4,5
@@ -62,6 +62,6 @@ Next Meeting
         * (Buyer) Use Story 3,4,5,6
         * Admin, Buyer, Seller Use Case Diagram
 
-## **02/18/24 Week 4 Meeting Time: 12:30 - 13:30**
+## **02/18/24 Week 4 Meeting || Time: 12:30 - 13:30**
 * Talked about diagrams and what we need to fix
 * Continued to work on Diagrams
