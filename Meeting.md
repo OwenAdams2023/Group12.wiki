@@ -1,5 +1,5 @@
 # Sprint 1
-## **|| 01/26/24 || Week 1 Meeting || Time: 15:16 - 16:34 || ** 
+## **|| 01/26/24 || Week 1 Meeting || Time: 15:16 - 16:34 ||** 
 * Talked about splitting the Software Requirements Specification
 * Went thought the SR doc and started filling out general ideas for each section
 * Decided on Shoe Store 
