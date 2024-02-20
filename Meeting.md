@@ -1,4 +1,4 @@
-### Sprint 1
+# Sprint 1
 ## **01/26/24 Meeting 1 Time: 15:16 - 16:34** 
 * Talked about splitting the Software Requirements Specification
 * Went thought the SR doc and started filling out general ideas for each section
@@ -37,7 +37,7 @@ Next Meeting
 * Put all sections on a combined Word Document ready for revision
 
 
-### Sprint 2 
+# Sprint 2 
 ## **02/10/24 Meeting 3 Time: 12:11 - 13:00** 
 * Split up the use stories for diagrams
     * Ali - (Admin) Use Story 2,3,4,5
@@ -48,7 +48,7 @@ Next Meeting
 ## **02/13/24 Lab Meeting Time: 18:30 - 19:30**
 * Re-split up work
     * Ali
-        *(Admin) Use Story 2,3,4,5
+        * (Admin) Use Story 2,3,4,5
         * Admin Use Class Diagram
     * Owen 
         * (Admin) Use Story 1
