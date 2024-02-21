@@ -223,7 +223,7 @@ Users can edit information of their posted product on the website with approval 
 * The system shall allow the user to add/remove or edit product information of products.
 
 
-## User Story 5: Reviece Payment
+## User Story 5: Receive Payment
 Users can receive payment for their products sold at the website.
 
 **Functionalities:**
