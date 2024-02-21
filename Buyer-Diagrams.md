@@ -1,8 +1,34 @@
 # Swimlane/Activity
+### Use Case 1: Account Registration
+
+### Use Case 2: Account Login
+
+### Use Case 3: Search Product
+
+### Use Case 4: Compare Product
+
+### Use Case 5: Buy Product
+
+### Use Case 6: Return Product
 
 # State
+### Use Case 1: Account Registration
+
+### Use Case 2: Account Login
+
+### Use Case 3: Search Product
+
+### Use Case 4: Compare Product
+
+### Use Case 5: Buy Product
+
+### Use Case 6: Return Product
 
 # Sequence
+### Use Case 1: Account Registration
+
+### Use Case 2: Account Login
+
 ### Use Case 3: Search Product
 ![image](https://github.com/OwenAdams2023/Group12/assets/129342936/6dec0daa-18f4-4378-ad52-895df57fb839)
 
