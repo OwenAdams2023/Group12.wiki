@@ -1,8 +1,9 @@
 # Swimlane/Activity
 ### Use Story 1: Account Registration
-
+<img width="440" alt="image" src="https://github.com/OwenAdams2023/Group12/assets/126014056/1b50fffb-a757-4ca0-a8d6-95d62b734360">
 
 ### Use Story 2: Account Login
+<img width="430" alt="image" src="https://github.com/OwenAdams2023/Group12/assets/126014056/e7ee7dab-feba-42b9-9811-b8c3683be265">
 
 ### Use Story 3: Search Product
 ![image](https://github.com/OwenAdams2023/Group12/assets/129342936/253e5226-33cc-4410-8837-a5fcf6fed8e6)
@@ -19,8 +20,10 @@
 
 # State
 ### Use Story 1: Account Registration
+<img width="438" alt="image" src="https://github.com/OwenAdams2023/Group12/assets/126014056/b4f42ca8-473b-4407-80e5-0252063e18d3">
 
 ### Use Story 2: Account Login
+<img width="441" alt="image" src="https://github.com/OwenAdams2023/Group12/assets/126014056/51ea148b-4b1d-442f-b1a9-81c78bda3821">
 
 ### Use Story 3: Search Product
 ![image](https://github.com/OwenAdams2023/Group12/assets/129342936/c9829439-92db-4b05-80b2-d0ea99018a37)
@@ -36,8 +39,10 @@
 
 # Sequence
 ### Use Story 1: Account Registration
+<img width="431" alt="image" src="https://github.com/OwenAdams2023/Group12/assets/126014056/fd40a133-2060-4847-8561-da50e7eecef1">
 
 ### Use Story 2: Account Login
+<img width="444" alt="image" src="https://github.com/OwenAdams2023/Group12/assets/126014056/2384f3dd-9cc5-45e6-bab6-fb46186d22b0">
 
 ### Use Story 3: Search Product
 ![image](https://github.com/OwenAdams2023/Group12/assets/129342936/6dec0daa-18f4-4378-ad52-895df57fb839)
