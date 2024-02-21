@@ -17,4 +17,3 @@ Functional Requirements:
 * The user can see an option on the webpage to log out of the account. The system shall log them out upon confirmation and user must log back in to access the webpage. 
 
 
-[sellerUserStory2.drawio.pdf](https://github.com/OwenAdams2023/Group12/files/14352584/sellerUserStory2.drawio.pdf)
