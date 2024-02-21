@@ -1,15 +1,21 @@
 # Swimlane/Activity
 ### Use Case 1: Account Registration
 
+
 ### Use Case 2: Account Login
 
 ### Use Case 3: Search Product
+![image](https://github.com/OwenAdams2023/Group12/assets/129342936/253e5226-33cc-4410-8837-a5fcf6fed8e6)
 
 ### Use Case 4: Compare Product
+![image](https://github.com/OwenAdams2023/Group12/assets/129342936/ce9d3581-13b4-43ea-9574-1f69c68f965b)
 
 ### Use Case 5: Buy Product
+![image](https://github.com/OwenAdams2023/Group12/assets/129342936/eaa1914c-a3cf-4fce-9f92-89dd641a1cc0)
 
 ### Use Case 6: Return Product
+![image](https://github.com/OwenAdams2023/Group12/assets/129342936/d9857c35-1504-434b-8e3d-1ae0f2055d33)
+
 
 # State
 ### Use Case 1: Account Registration
@@ -17,12 +23,16 @@
 ### Use Case 2: Account Login
 
 ### Use Case 3: Search Product
+![image](https://github.com/OwenAdams2023/Group12/assets/129342936/c9829439-92db-4b05-80b2-d0ea99018a37)
 
 ### Use Case 4: Compare Product
+![image](https://github.com/OwenAdams2023/Group12/assets/129342936/3d08ec05-c335-401f-816b-34f70f08d4e5)
 
 ### Use Case 5: Buy Product
+![image](https://github.com/OwenAdams2023/Group12/assets/129342936/4db41168-c0e6-4fd0-92a4-6fa7e8335fb6)
 
 ### Use Case 6: Return Product
+![image](https://github.com/OwenAdams2023/Group12/assets/129342936/249a558b-3ecf-449c-89e5-7fd2b8e74f85)
 
 # Sequence
 ### Use Case 1: Account Registration
