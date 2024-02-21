@@ -1,5 +1,6 @@
 # Swimlane/Activity
 ## Use Story 1: Account Registration
+<img width="442" alt="image" src="https://github.com/OwenAdams2023/Group12/assets/126014056/acc4e6be-e2e1-40e9-a6a5-9afd8a83769d">
 
 ## Use Story 2: Account Login/Logout
 ![Seller_2_Swimlane](https://github.com/OwenAdams2023/Group12/assets/156827373/0de483cb-d609-47e6-9d74-9201feaf7618)
@@ -17,6 +18,7 @@
 
 # State
 ## Use Story 1: Account Registration
+<img width="434" alt="image" src="https://github.com/OwenAdams2023/Group12/assets/126014056/f6027f0b-afd5-4c39-b3d2-1a357e3ede69">
 
 ## Use Story 2: Account Login/Logout
 ![Seller_2_State](https://github.com/OwenAdams2023/Group12/assets/156827373/abc78e64-1056-4970-a4c5-71c290e28716)
@@ -34,6 +36,7 @@
 
 # Sequence
 ## Use Story 1: Account Registration
+<img width="425" alt="image" src="https://github.com/OwenAdams2023/Group12/assets/126014056/ba9a603e-44ad-43f4-b466-00a82ae094bb">
 
 ## Use Story 2: Account Login/Logout
 ![Seller_2_Sequence](https://github.com/OwenAdams2023/Group12/assets/156827373/70c985c1-83ff-44a6-85a1-7b242dc1f19a)
