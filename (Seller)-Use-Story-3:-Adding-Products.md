@@ -13,3 +13,5 @@ Functional Requirements:
 * The system shall forward the product approval request to the admin account. 
 
 * Upon approval from the admin, the post shall immediately be moved from the pre-approved product database to the inventory database and posted on the website. 
+
+[sellerUserStory3.drawio.pdf](https://github.com/OwenAdams2023/Group12/files/14352636/sellerUserStory3.drawio.pdf)
