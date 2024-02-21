@@ -1,5 +1,6 @@
 # Swimlane/Activity
 ### Use Story 1: User Login
+<img width="446" alt="image" src="https://github.com/OwenAdams2023/Group12/assets/126014056/98026d85-8eac-46f0-a5b1-cc9b347bf421">
 
 ### Use Story 2: Approve/Deny Accounts
 ![Admin_Swimline_AD_Account drawio](https://github.com/OwenAdams2023/Group12/assets/129342936/e35b4345-77f8-47cc-8365-4d6c025af73d)
@@ -16,6 +17,7 @@
 
 # State
 ### Use Story 1: User Login
+<img width="449" alt="image" src="https://github.com/OwenAdams2023/Group12/assets/126014056/607967f6-607a-49c0-9edf-0c64f9595090">
 
 ### Use Story 2: Approve/Deny Accounts
 ![Admin_State_AD_Account drawio](https://github.com/OwenAdams2023/Group12/assets/129342936/bdd17902-15a7-48e1-8a1a-6be290274daa)
@@ -32,6 +34,7 @@
 
 # Sequence
 ### Use Story 1: User Login
+<img width="460" alt="image" src="https://github.com/OwenAdams2023/Group12/assets/126014056/5de84dcb-c8fc-491b-834f-c34115c36c1c">
 
 ### Use Story 2: Approve/Deny Accounts
 ![Admin_Sequence_AD_Account drawio](https://github.com/OwenAdams2023/Group12/assets/129342936/196fd859-1390-42d6-9f38-98c64a53f8df)
