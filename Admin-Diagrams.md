@@ -18,17 +18,16 @@
 ### Use Story 1: User Login
 
 ### Use Story 2: Approve/Deny Accounts
-![Admin_Sequence_AD_Account drawio](https://github.com/OwenAdams2023/Group12/assets/129342936/6936d327-f8f3-47f8-ae65-74098c9d248e)
+![Admin_State_AD_Account drawio](https://github.com/OwenAdams2023/Group12/assets/129342936/bdd17902-15a7-48e1-8a1a-6be290274daa)
 
 ### Use Story 3: Approve/Deny Products
-![Admin_Sequence_AD_Product drawio](https://github.com/OwenAdams2023/Group12/assets/129342936/eb97188f-df19-42f7-b150-6fd3cf39cba2)
+![Admin_State_AD_Products drawio](https://github.com/OwenAdams2023/Group12/assets/129342936/55f5b035-aef1-4617-8275-b36144bc4a86)
 
 ### Use Story 4: Approve/Deny Modifications
-![Admin_Sequence_AD_Product_Mod drawio](https://github.com/OwenAdams2023/Group12/assets/129342936/c9aa4d14-6bb6-4a78-b958-29b125aaedbc)
+![Admin_State_AD_Modifications drawio](https://github.com/OwenAdams2023/Group12/assets/129342936/4e30605f-4f9d-4688-8806-1b10fe58c98c)
 
 ### Use Story 5: Access Account Information
-![Admin_Sequence_AD_Account drawio](https://github.com/OwenAdams2023/Group12/assets/129342936/66cc9d9f-3baf-45ef-b26b-91a5078bcf36)
-
+![Admin_State_View_Account drawio](https://github.com/OwenAdams2023/Group12/assets/129342936/f354c5f7-d172-4416-ad1e-276f4750418b)
 
 
 # Sequence
