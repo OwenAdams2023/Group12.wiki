@@ -65,3 +65,9 @@ Next Meeting
 ## **|| 02/18/24 || Week 4 Meeting || Time: 12:30 - 13:30 ||**
 * Talked about diagrams and what we need to fix
 * Continued to work on Diagrams
+
+## **|| 02/20/24 || Lab Meeting || Time: 18:30 - 21:00 ||**
+* Went through the different diagrams to make them more cohesive
+* Worked on Arc Diagram & Component
+* Merged all sections of the Class Diagram
+* Continued to work on the diagrams to finish before the deadline
