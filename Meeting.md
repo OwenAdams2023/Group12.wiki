@@ -72,6 +72,7 @@ Next Meeting
 * Merged all sections of the Class Diagram
 * Continued to work on the diagrams to finish before the deadline
 
+#Sprint 3
 ## **|| 02/27/24 || Lab Meeting || Time: 18:30 - 19:20 ||** 
 * Talked about our plan for sprint 3
 * Figured out our roles for the website
@@ -84,4 +85,5 @@ Next Meeting
 
 ## **|| 03/02/24 || Week 6 Meeting || Time: 12:00 -  ||** 
 * Worked on checkpoint 1 of sprint 3
-* 
+* Talked about progress made on front end with account creation page and login page, and
+  also discussed progress in backend, including database made and code for storing account creation info
