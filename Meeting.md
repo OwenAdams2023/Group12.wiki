@@ -72,7 +72,7 @@ Next Meeting
 * Merged all sections of the Class Diagram
 * Continued to work on the diagrams to finish before the deadline
 
-#Sprint 3
+# Sprint 3
 ## **|| 02/27/24 || Lab Meeting || Time: 18:30 - 19:20 ||** 
 * Talked about our plan for sprint 3
 * Figured out our roles for the website
