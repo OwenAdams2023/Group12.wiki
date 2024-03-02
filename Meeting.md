@@ -83,7 +83,8 @@ Next Meeting
 * Talked about getting the login started for this week so we have a baseline to start from
 * Once we get the login working we can hard split up and start working on the backend
 
-## **|| 03/02/24 || Week 6 Meeting || Time: 12:00 -  ||** 
+## **|| 03/02/24 || Week 6 Meeting || Time: 12:00 -  13:05||** 
 * Worked on checkpoint 1 of sprint 3
 * Talked about progress made on front end with account creation page and login page, and
   also discussed progress in backend, including database made and code for storing account creation info
+* Shared screenshots in discord of progress being made, also wrote up the progress report for checkpoint 1
