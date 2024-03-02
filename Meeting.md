@@ -72,7 +72,7 @@ Next Meeting
 * Merged all sections of the Class Diagram
 * Continued to work on the diagrams to finish before the deadline
 
-## **|| 02/27/24 || Lab Meeting || Time: 18:30 -  ||** 
+## **|| 02/27/24 || Lab Meeting || Time: 18:30 - 19:20 ||** 
 * Talked about our plan for sprint 3
 * Figured out our roles for the website
     * Ali - Frontend
@@ -81,3 +81,7 @@ Next Meeting
     * Destiny - Backend
 * Talked about getting the login started for this week so we have a baseline to start from
 * Once we get the login working we can hard split up and start working on the backend
+
+## **|| 03/02/24 || Week 6 Meeting || Time: 12:00 -  ||** 
+* Worked on checkpoint 1 of sprint 3
+* 
