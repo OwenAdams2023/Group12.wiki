@@ -88,3 +88,23 @@ Next Meeting
 * Talked about progress made on front end with account creation page and login page, and
   also discussed progress in backend, including database made and code for storing account creation info
 * Shared screenshots in discord of progress being made, also wrote up the progress report for checkpoint 1
+
+## **|| 03/05/24 || Lab Meeting || Time: 18:30 -  19:25||** 
+* Backend
+    * Destiny
+        * Buyer Search
+        * Buyer Buy
+        * Check out
+        * Return (?)
+    * Nisha
+        * Seller functionality
+        * Add/Edit Products to marketplace
+        * Extraction of funds
+* Frontend
+    * Owen
+        * Marketplace
+    * Ali
+        * Buyer account page
+        * Seller account page
+
+* We will be testing as we go
