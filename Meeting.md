@@ -108,3 +108,11 @@ Next Meeting
         * Seller account page
 
 * We will be testing as we go
+
+## **|| 03/18/24 || week 7 Meeting || Time: 19:30 -  21:25||** 
+* Got caught up on everything we did over spring break
+* Got our base page for the store working, this includes...
+    * Viewing items in the store
+    * Adding items to the store along with images
+    * Allowing only seller accounts to add products 
+    * Buyers are only allowed to look at the store
