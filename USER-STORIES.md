@@ -16,7 +16,9 @@ Admin can login securely using their registered credentials. The system should p
 * If authentication is unsuccessful, an error message will be displayed, and the user will be prompted to enter their information again.
 
 ***
-
+### Steps
+1) On the top Navigation Bar click log in
+2) Once the correct credentials have been placed it will allow you to log into Sneak Peek
 
 
 ## User Story 2: Approve Deny Accounts
@@ -32,6 +34,9 @@ Admin has the privilege to manage new accounts on the platform. They should be a
 * The system shall allow the admin to approve the creation of account by clicking the “Approve” button on the page.
 
 * The system shall allow the admin to deny the creation of account by clicking the “Reject” button on the page.
+***
+### Steps
+
 
 ## User Story 3: Approve Deny Products
 Admin has privilege to manage posting of new products on the platform. They should be able to view new product requests and approve or deny it.
@@ -47,6 +52,8 @@ Admin has privilege to manage posting of new products on the platform. They shou
 * The system shall allow the admin to deny the product to be posted on the website by clicking the “Reject” button on the page.
 
 * The system shall immediately post the product listing on the website upon approval by the admin.
+***
+### Steps
 
 
 ## User Story 4: Approve Deny Modifications
@@ -64,6 +71,8 @@ Admin has privilege to approve or deny the modifications made by the seller on p
 * The system shall allow the admin to deny the product to be posted on the website by clicking the “Reject” button on the page.
 
 * The system shall immediately post the product listing on the website upon approval by the admin.
+***
+### Steps
 
 
 ## User Story 5: Access Account Information
@@ -80,6 +89,8 @@ Admin has privilege to access the account information of both buyer and seller a
 * For seller accounts, the admin shall further be able to see their product listing history and income through the website.
 
 * For buyer accounts, the admin shall further be able to see their order history.
+***
+### Steps
 
 
 
@@ -94,6 +105,10 @@ New users can register for an account by putting in their information and their 
 * The new user shall put in information including username, email, phone number, password, address, and their card information.
 
 * The system shall then forward the account approval request to the admin account.
+***
+### Steps
+1) On the top Navigation Bar there is a tab called "Registration", click it.
+2) Once onto the page fill out the correct information in order to register the account.
 
 
 ## User Story 2: Account Login/Logout
@@ -110,6 +125,14 @@ Users with approved accounts can login to their account and access the website b
 * If authentication attempt is successful, the user will be taken to the home page where they can view the web page and products and access admin privileges.
 
 * If authentication is unsuccessful, an error message will be displayed, and user will be prompted to enter their information again.
+***
+### Steps
+LOG IN
+1) On the top Navigation bar there will be a log in button.
+2) Once added the correct information for your account you will be given access into Sneak Peek.
+LOG OUT
+1) On the top Navigation bar there will be a button to log out.
+2) Once clicked you have been successfully logged out of your account.
 
 
 ## User Story 3: Search Product
@@ -120,6 +143,9 @@ Users can search for products on the website using specific identifiers.
 * The user shall be able to access a search bar on the homepage to search for products.
 
 * The user shall be able to search products using identifiers like name, brand, type, or a combination of those.
+***
+### Steps
+1) 
 
 
 ## User Story 4: Compare Product
@@ -130,6 +156,9 @@ Users can compare the price of similar products on the website that they are int
 * The user shall be able to click on a product and access the compare button.
 
 * The system shall provide a list of similar products based on the type and show the price they are listed at.
+***
+### Steps
+1)
 
 
 ## User Story 5: Buy Product
@@ -150,6 +179,12 @@ Users can add products to the cart, remove products from the cart and checkout p
 * Checking out an item in the cart shall remove the product from inventory database and/or cart database and move it to a shipping database, reserving the product for the customer while they have it in their cart.
 
 * The system shall move the account information to the corresponding shipping database and associate it with the user’s account ID.
+***
+### Steps
+1) Click on the item for purchase
+2) Add it to your cart
+3) Once in the cart you will see a list of all the items for purchase as well as the total amount of your cart
+4) Click the check out button
 
 
 ## User Story 6: Return Product
@@ -166,6 +201,8 @@ Users can return the products they buy from the website and get a refund.
 * Once the return order is initiated, the user shall be able to see the shipping information for the seller warehouse.
 
 * Once the returned product has been received by the seller warehouse, the seller shall return payment to the buyer.
+***
+### Steps
 
 
 
