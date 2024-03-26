@@ -285,6 +285,7 @@ Users can edit information of their posted product on the website with approval 
 ### Steps
 
 
+
 ## User Story 5: Receive Payment
 Users can receive payment for their products sold at the website.
 
@@ -295,4 +296,6 @@ Users can receive payment for their products sold at the website.
 * The system shall allow the user to deposit the payment to their bank account.
 ***
 ### Steps
-1) On the seller account there will be a seller 
+1) On the seller account there will be a seller earnings tab
+2) when clicked you will be able to see all the earnings collected from the products sold
+3) Once the button at the bottom is clicked you will be able to collect the earnings that are in the wallet of the seller
