@@ -146,7 +146,9 @@ Users can search for products on the website using specific identifiers.
 * The user shall be able to search products using identifiers like name, brand, type, or a combination of those.
 ***
 ### Steps
-1) 
+1) On the top of the Navigation Bar click the search button
+2) In the search bar that says "Search for product" Type in a keyword with what you are looking for
+3) Click search and there will be a product with the associated key word
 
 
 ## User Story 4: Compare Product
@@ -204,7 +206,11 @@ Users can return the products they buy from the website and get a refund.
 * Once the returned product has been received by the seller warehouse, the seller shall return payment to the buyer.
 ***
 ### Steps
-1) 
+1) On the Navigation Bar click the Order History
+2) Here you will see any previous purchases
+3) Here you will find your Order ID as well 
+4) Click on return order where you will fill out a question about why you would like to return 
+5) Return Confirmation
 
 
 # Seller
@@ -283,6 +289,9 @@ Users can edit information of their posted product on the website with approval 
 * The system shall allow the user to add/remove or edit product information of products.
 ***
 ### Steps
+1) Go to View listings on the top Navigation Bar under the Account dropdown menu
+2) You will see "Delete Listing" and "Update Listing" on each product you have added
+3) Click the "Update Listing" where you will be able to update and edit any and all information on the product.
 
 
 
