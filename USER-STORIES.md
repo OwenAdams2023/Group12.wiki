@@ -130,6 +130,7 @@ Users with approved accounts can login to their account and access the website b
 LOG IN
 1) On the top Navigation bar there will be a log in button.
 2) Once added the correct information for your account you will be given access into Sneak Peek.
+
 LOG OUT
 1) On the top Navigation bar there will be a button to log out.
 2) Once clicked you have been successfully logged out of your account.
