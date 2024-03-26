@@ -204,7 +204,7 @@ Users can return the products they buy from the website and get a refund.
 * Once the returned product has been received by the seller warehouse, the seller shall return payment to the buyer.
 ***
 ### Steps
-
+1) 
 
 
 # Seller
@@ -218,6 +218,11 @@ New users can register for an account by putting in their information and their 
 * The new user shall put in information including username, email, phone number, password, address, and their card information.
 
 * The system shall then forward the account approval request to the admin account.
+***
+### Steps
+1) On the top Navigation bar there will be a tab called "Register", click it.
+2) Once on the registration tab there will be a drop down option to make the account as a seller
+3) Once the correct credentials are input you will be able to see the account as a seller
 
 
 ## User Story 2: Account Login/Logout
@@ -236,6 +241,15 @@ Users with approved accounts can login to their account and access the website b
 * If authentication is unsuccessful, an error message will be displayed, and the user will be prompted to enter their information again.
 
 * The user can see an option on the webpage to log out of the account. The system shall log them out upon confirmation and user must log back in to access the webpage.
+***
+### Steps
+LOG IN
+1) On the top Navigation bar there will be a log in button.
+2) Once added the correct information for your account you will be given access into Sneak Peek.
+
+LOG OUT
+1) On the top Navigation bar there will be a button to log out.
+2) Once clicked you have been successfully logged out of your account.
 
 
 ## User Story 3: Adding Products
@@ -252,6 +266,11 @@ Users can add products on the website for selling with the approval from the adm
 * The system shall forward the product approval request to the admin account.
 
 * Upon approval from the admin, the post shall immediately be moved from the pre-approved product database to the inventory database and posted on the website.
+***
+### Steps
+1) On the seller account on the top Navigation Bar there will be a tab to add products
+2) On this page you will be instructed to fill out the necessary information as well as an image of your product
+3) Once all the information is in you will hit the confirm button where you will be able to see your product on the main page
 
 
 ## User Story 4: Editing Product Details
@@ -262,6 +281,8 @@ Users can edit information of their posted product on the website with approval 
 * The user shall be able to view the approved and non-approved product postings on the website.
 
 * The system shall allow the user to add/remove or edit product information of products.
+***
+### Steps
 
 
 ## User Story 5: Receive Payment
@@ -272,3 +293,6 @@ Users can receive payment for their products sold at the website.
 * The system shall provide a page on the website where the user will be able to view the total earnings from the products sold.
 
 * The system shall allow the user to deposit the payment to their bank account.
+***
+### Steps
+1) On the seller account there will be a seller 
