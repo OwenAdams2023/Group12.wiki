@@ -15,9 +15,9 @@ Admin can login securely using their registered credentials. The system should p
 
 * If authentication is unsuccessful, an error message will be displayed, and the user will be prompted to enter their information again.
 
-***
 ### Steps
 TBD
+***
 
 
 ## User Story 2: Approve Deny Accounts
@@ -33,9 +33,10 @@ Admin has the privilege to manage new accounts on the platform. They should be a
 * The system shall allow the admin to approve the creation of account by clicking the “Approve” button on the page.
 
 * The system shall allow the admin to deny the creation of account by clicking the “Reject” button on the page.
-***
+
 ### Steps
 TBD
+***
 
 ## User Story 3: Approve Deny Products
 Admin has privilege to manage posting of new products on the platform. They should be able to view new product requests and approve or deny it.
@@ -51,9 +52,11 @@ Admin has privilege to manage posting of new products on the platform. They shou
 * The system shall allow the admin to deny the product to be posted on the website by clicking the “Reject” button on the page.
 
 * The system shall immediately post the product listing on the website upon approval by the admin.
-***
+
 ### Steps
 TBD
+***
+
 
 ## User Story 4: Approve Deny Modifications
 
@@ -70,9 +73,11 @@ Admin has privilege to approve or deny the modifications made by the seller on p
 * The system shall allow the admin to deny the product to be posted on the website by clicking the “Reject” button on the page.
 
 * The system shall immediately post the product listing on the website upon approval by the admin.
-***
+
 ### Steps
 TBD
+***
+
 
 ## User Story 5: Access Account Information
 Admin has privilege to access the account information of both buyer and seller accounts on the e-commerce website.
@@ -88,9 +93,11 @@ Admin has privilege to access the account information of both buyer and seller a
 * For seller accounts, the admin shall further be able to see their product listing history and income through the website.
 
 * For buyer accounts, the admin shall further be able to see their order history.
-***
+
 ### Steps
 TBD
+***
+
 
 
 # Buyer
@@ -104,7 +111,7 @@ New users can register for an account by putting in their information and their 
 * The new user shall put in information including username, email, phone number, password, address, and their card information.
 
 * The system shall then forward the account approval request to the admin account.
-***
+
 ### Steps
 1) On the top Navigation Bar there is a tab called "Registration", click it.
     * Output: Registration Page pulls out.
@@ -112,6 +119,7 @@ New users can register for an account by putting in their information and their 
     * Output: You should see a dropdown bar that says seller or buyer, here you will select buyer.
 3) Once onto the page fill out the correct information in order to register the account.
     * Output: You have registered for the account and are pulled back to the main page.
+***
 
 
 ## User Story 2: Account Login/Logout
@@ -128,7 +136,7 @@ Users with approved accounts can login to their account and access the website b
 * If authentication attempt is successful, the user will be taken to the home page where they can view the web page and products and access admin privileges.
 
 * If authentication is unsuccessful, an error message will be displayed, and user will be prompted to enter their information again.
-***
+
 ### Steps
 LOG IN
 1) On the top Navigation bar there will be a dropdown button under "Account".
@@ -143,6 +151,7 @@ LOG OUT
     * Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout".
 2) Click the logout button.
     * Output: A message has shown that you have been successfully logged out.
+***
 
 
 ## User Story 3: Search Product
@@ -153,12 +162,13 @@ Users can search for products on the website using specific identifiers.
 * The user shall be able to access a search bar on the homepage to search for products.
 
 * The user shall be able to search products using identifiers like name, brand, type, or a combination of those.
-***
+
 ### Steps
 1) On the top of the Navigation Bar click the search button
     * Output: once clicked you will be navigated to a search page where you will find a search bar.
 2) Type in the keyword for the product you are looking for.
     * Output: The product with an associated keyword will show up.
+***
 
 
 ## User Story 4: Compare Product
@@ -169,9 +179,10 @@ Users can compare the price of similar products on the website that they are int
 * The user shall be able to click on a product and access the compare button.
 
 * The system shall provide a list of similar products based on the type and show the price they are listed at.
-***
+
 ### Steps
 1) TBD
+***
 
 
 ## User Story 5: Buy Product
@@ -192,7 +203,7 @@ Users can add products to the cart, remove products from the cart and checkout p
 * Checking out an item in the cart shall remove the product from inventory database and/or cart database and move it to a shipping database, reserving the product for the customer while they have it in their cart.
 
 * The system shall move the account information to the corresponding shipping database and associate it with the user’s account ID.
-***
+
 ### Steps
 1) Click on the item for purchase.
     * Output: The item page will pop up where you can view all the associated aspects of the product.
@@ -202,6 +213,7 @@ Users can add products to the cart, remove products from the cart and checkout p
     * Output: You will see a list of products that you have added to the cart as well as the total at the bottom of the screen.
 4) Click the checkout button.
     * Output: You will be directed to the checkout page where you will have to fill out the required fields to completely check out. Once checked out you will see a payment successful page. Where you can navigate back to the main page.
+***
 
 
 ## User Story 6: Return Product
@@ -218,7 +230,7 @@ Users can return the products they buy from the website and get a refund.
 * Once the return order is initiated, the user shall be able to see the shipping information for the seller warehouse.
 
 * Once the returned product has been received by the seller warehouse, the seller shall return payment to the buyer.
-***
+
 ### Steps
 1) On the top Navigation bar there will be a dropdown button under "Account".
     * Output: Dropdown bar with "Profile", "Order History", "User Info", and "Logout".
@@ -228,6 +240,7 @@ Users can return the products they buy from the website and get a refund.
     * Output: You will be directed to a page where you can put in the reasoning on why you are returning the product.
 4) Click confirm.
     * Output: The return confirmation page will pop up showing that you have successfully returned your order.
+***
 
 
 # Seller
@@ -241,7 +254,7 @@ New users can register for an account by putting in their information and their 
 * The new user shall put in information including username, email, phone number, password, address, and their card information.
 
 * The system shall then forward the account approval request to the admin account.
-***
+
 ### Steps
 1) On the top Navigation Bar there is a tab called "Registration", click it.
     * Output: Registration Page pulls out.
@@ -249,6 +262,7 @@ New users can register for an account by putting in their information and their 
     * Output: You should see a dropdown bar that says seller or buyer, here you will select seller.
 3) Once onto the page fill out the correct information in order to register the account.
     * Output: You have registered for the account and are pulled back to the main page.
+***
 
 
 ## User Story 2: Account Login/Logout
@@ -267,7 +281,7 @@ Users with approved accounts can login to their account and access the website b
 * If authentication is unsuccessful, an error message will be displayed, and the user will be prompted to enter their information again.
 
 * The user can see an option on the webpage to log out of the account. The system shall log them out upon confirmation and user must log back in to access the webpage.
-***
+
 ### Steps
 LOG IN
 1) On the top Navigation bar there will be a dropdown button under "Account".
@@ -282,6 +296,7 @@ LOG OUT
     * Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout", "Add Products", "Edit Listings", "Seller Earnings".
 2) Click the logout button.
     * Output: A message has shown that you have been successfully logged out.
+***
 
 
 ## User Story 3: Adding Products
@@ -315,7 +330,7 @@ Users can edit information of their posted product on the website with approval 
 * The user shall be able to view the approved and non-approved product postings on the website.
 
 * The system shall allow the user to add/remove or edit product information of products.
-***
+
 ### Steps
 1) On the top Navigation bar there will be a dropdown button under "Account".
     * Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout", "Add Product", "Edit Listings", "Seller Earnings".
@@ -325,6 +340,7 @@ Users can edit information of their posted product on the website with approval 
     * Output: You will be redirected to a page for that product where you can edit specific details about the product.
 4) Click the Update Product button to confirm the changes.
     * Output: The page refreshes with the edited information.
+***
 
 
 
@@ -336,7 +352,7 @@ Users can receive payment for their products sold at the website.
 * The system shall provide a page on the website where the user will be able to view the total earnings from the products sold.
 
 * The system shall allow the user to deposit the payment to their bank account.
-***
+
 ### Steps
 1) On the top Navigation bar there will be a dropdown button under "Account".
     * Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout", "Add Product", "Edit Listings", "Seller Earnings".
@@ -344,3 +360,4 @@ Users can receive payment for their products sold at the website.
     * Output: You will be redirected to the Seller's earnings page where you can see the products that have been purchased as well as the total earnings.
 2) Click "Collect Earnings"
     * Output: Once clicked your earnings have been sent to your bank making the total go to $0.00.
+***
