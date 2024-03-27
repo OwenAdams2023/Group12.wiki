@@ -1,16 +1,14 @@
 # Buyer Test Cases
+### Login
 ### Search
-### Compare
-### Buy
-### Return
+### Add to Cart
+### Remove to Cart
+### Update Cart
 
 # Seller
+### Login
 ### Add Products
-### Sell Products
-### Recieve Payments
+### Edit Products
 
 # Admin
-### Approve User
-### Block User
-### Approve Products
-### Deny Products
+### Login
