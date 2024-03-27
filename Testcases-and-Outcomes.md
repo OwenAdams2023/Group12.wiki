@@ -12,4 +12,5 @@
 
 # Admin Test Cases
 ### Login
-bruh
+Below is the test case results for the admin logging in using correct username and password
+<img width="961" alt="AdminLogin_CorrectNameAndPW" src="https://github.com/OwenAdams2023/Group12/assets/126014056/75ba35e0-03f9-4a66-be84-f6c07dbbac23">
