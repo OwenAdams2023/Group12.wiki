@@ -5,10 +5,10 @@
 ### Remove to Cart
 ### Update Cart
 
-# Seller
+# Seller Test Cases
 ### Login
 ### Add Products
 ### Edit Products
 
-# Admin
+# Admin Test Cases
 ### Login
