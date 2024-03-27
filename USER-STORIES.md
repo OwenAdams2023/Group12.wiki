@@ -133,7 +133,7 @@ Users with approved accounts can login to their account and access the website b
 ### Steps
 LOG IN
 1) On the top Navigation bar there will be a dropdown button under "Account".
-Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout".
+* Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout".
 2) You will click the log in option from that dropdown menu.
 Output: The Login Page will pop up.
 3) Once added the correct information for your account you will be given access into Sneak Peek.
