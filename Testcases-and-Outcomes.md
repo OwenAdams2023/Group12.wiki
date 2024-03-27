@@ -1,7 +1,7 @@
 # Overall User Test Cases (2 total)
 ### Login
 Below are the test results for incorrect user login (whether its seller, admin, or buyer), which are two test cases:
-1) Login with wrong name and password.
+1) Login with wrong name and password. On item 7, there was a dropdown banner that states "Wrong credentials, please try again", which makes the user try their login info again.
 <img width="960" alt="UserLogin_WrongNameAndPW" src="https://github.com/OwenAdams2023/Group12/assets/126014056/f4ce3477-d52a-4c73-883c-2e4c252cd5cf">
 
 2) Login with correct name and wrong password.
