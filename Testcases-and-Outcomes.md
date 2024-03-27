@@ -8,12 +8,34 @@ Below are the test results for incorrect user login (whether its seller, admin, 
 <img width="961" alt="UserLogin_WrongPW" src="https://github.com/OwenAdams2023/Group12/assets/126014056/5c08cf3d-a9ba-4e00-8a88-2987a7e9a46f">
 
 
-# Buyer Test Cases
+# Buyer Test Cases (7 total)
 ### Login
+Below are the test results for the buyer loggin in using correct credentials.
+<img width="961" alt="BuyerLogin_CorrectNameAndPW" src="https://github.com/OwenAdams2023/Group12/assets/126014056/bf44e1af-6e03-4fc2-a85f-25fedf21ab35">
+
 ### Search
+1) Below are the test results for the logged in buyer searching for an item that is not in the store.
+<img width="959" alt="Buyer_Search_itemNotFound" src="https://github.com/OwenAdams2023/Group12/assets/126014056/622b6303-6948-4ca0-8b1b-90a104c20582">
+
+2) Below are the test results for the logged in buyer searching for an item that is in the store.
+<img width="958" alt="Buyer_Search_ItemFound" src="https://github.com/OwenAdams2023/Group12/assets/126014056/9af1bb65-bf97-4e32-a1e1-eba8c3e2ce1c">
+
 ### Add to Cart
-### Remove to Cart
+Below are the test results for the logged in buyer adding an item to their shopping cart.
+<img width="971" alt="Buyer_AddToCartTest" src="https://github.com/OwenAdams2023/Group12/assets/126014056/c7794167-2327-45c5-a78d-a8f6c86964ed">
+
+### Remove from Cart
+Below are the test results for the logged in buyer removing an item from their shopping cart.
+<img width="955" alt="Buyer_RemoveFromCartTest" src="https://github.com/OwenAdams2023/Group12/assets/126014056/7e17cdcb-1b78-461f-a315-32f98b5a437f">
+
 ### Update Cart
+Below are the test results for the logged in buyer updating their cart information (quantity of items in cart).
+<img width="954" alt="Buyer_UpdateCartTest" src="https://github.com/OwenAdams2023/Group12/assets/126014056/5ade26ab-2a73-48e6-a802-c8d3d2d5b579">
+
+### Checkout Cart
+Below are the test results for the logged in buyer checking out their cart (purchasing items). This test case resulted in some errors in Katalon due to an issue with the card expiration date field being a dropdown field that katalon did not recognize.
+<img width="961" alt="BuyerCart_Checkout" src="https://github.com/OwenAdams2023/Group12/assets/126014056/9dd16406-01af-48af-bfe3-37d7d7065c54">
+
 
 # Seller Test Cases (5 total)
 ### Login
