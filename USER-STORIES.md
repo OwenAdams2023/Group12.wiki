@@ -108,7 +108,11 @@ New users can register for an account by putting in their information and their 
 ***
 ### Steps
 1) On the top Navigation Bar there is a tab called "Registration", click it.
-2) Once onto the page fill out the correct information in order to register the account.
+Output: Registration Page pulls out.
+2) Change the account type to the appropriate account.
+Output: You should see a dropdown bar that says seller or buyer, here you will select buyer.
+3) Once onto the page fill out the correct information in order to register the account.
+Output: You have registered for the account and are pulled back to the main page.
 
 
 ## User Story 2: Account Login/Logout
@@ -128,12 +132,18 @@ Users with approved accounts can login to their account and access the website b
 ***
 ### Steps
 LOG IN
-1) On the top Navigation bar there will be a log in button.
-2) Once added the correct information for your account you will be given access into Sneak Peek.
+1) On the top Navigation bar there will be a dropdown button under "Account".
+Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout".
+2) You will click the log in option from that dropdown menu.
+Output: The Login Page will pop up.
+3) Once added the correct information for your account you will be given access into Sneak Peek.
+Output: You will be navigated back to the main page.
 
 LOG OUT
-1) On the top Navigation bar there will be a button to log out.
-2) Once clicked you have been successfully logged out of your account.
+1) On the top Navigation bar there will be a dropdown button under "Account".
+Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout".
+2) Click the logout button.
+Output: A message has shown that you have been successfully logged out.
 
 
 ## User Story 3: Search Product
@@ -147,8 +157,9 @@ Users can search for products on the website using specific identifiers.
 ***
 ### Steps
 1) On the top of the Navigation Bar click the search button
-2) In the search bar that says "Search for product" Type in a keyword with what you are looking for
-3) Click search and there will be a product with the associated key word
+Output: once clicked you will be navigated to a search page where you will find a search bar.
+2) Type in the keyword for the product you are looking for.
+Output: The product with an associated keyword will show up.
 
 
 ## User Story 4: Compare Product
@@ -161,7 +172,7 @@ Users can compare the price of similar products on the website that they are int
 * The system shall provide a list of similar products based on the type and show the price they are listed at.
 ***
 ### Steps
-1)
+1) TBD
 
 
 ## User Story 5: Buy Product
@@ -184,10 +195,14 @@ Users can add products to the cart, remove products from the cart and checkout p
 * The system shall move the account information to the corresponding shipping database and associate it with the user’s account ID.
 ***
 ### Steps
-1) Click on the item for purchase
-2) Add it to your cart
-3) Once in the cart you will see a list of all the items for purchase as well as the total amount of your cart
-4) Click the check out button
+1) Click on the item for purchase.
+Output: The item page will pop up where you can view all the associated aspects of the product.
+2) Add it to your cart.
+Output: The cart icon on the top right will update with the quantity of items currently in your cart.
+3) Click on Cart.
+Output: You will see a list of products that you have added to the cart as well as the total at the bottom of the screen.
+4) Click the checkout button.
+Output: You will be directed to the checkout page where you will have to fill out the required fields to completely check out. Once checked out you will see a payment successful page. Where you can navigate back to the main page.
 
 
 ## User Story 6: Return Product
@@ -206,11 +221,14 @@ Users can return the products they buy from the website and get a refund.
 * Once the returned product has been received by the seller warehouse, the seller shall return payment to the buyer.
 ***
 ### Steps
-1) On the Navigation Bar click the Order History
-2) Here you will see any previous purchases
-3) Here you will find your Order ID as well 
-4) Click on return order where you will fill out a question about why you would like to return 
-5) Return Confirmation
+1) On the top Navigation bar there will be a dropdown button under "Account".
+Output: Dropdown bar with "Profile", "Order History", "User Info", and "Logout".
+2) Click the "Order History" page.
+Output: Here you will see any previous purchases, if nothing has been purchased then it will say that you have not purchased any items. You will see any information on your products such as "Order ID", "Quantity", "Item Name", and "Item Image".
+3) Click on return order.
+Output: You will be directed to a page where you can put in the reasoning on why you are returning the product.
+4) Click confirm.
+Output: The return confirmation page will pop up showing that you have successfully returned your order.
 
 
 # Seller
@@ -226,9 +244,12 @@ New users can register for an account by putting in their information and their 
 * The system shall then forward the account approval request to the admin account.
 ***
 ### Steps
-1) On the top Navigation bar there will be a tab called "Register", click it.
-2) Once on the registration tab there will be a drop down option to make the account as a seller
-3) Once the correct credentials are input you will be able to see the account as a seller
+1) On the top Navigation Bar there is a tab called "Registration", click it.
+Output: Registration Page pulls out.
+2) Change the account type to the appropriate account.
+Output: You should see a dropdown bar that says seller or buyer, here you will select seller.
+3) Once onto the page fill out the correct information in order to register the account.
+Output: You have registered for the account and are pulled back to the main page.
 
 
 ## User Story 2: Account Login/Logout
@@ -250,12 +271,18 @@ Users with approved accounts can login to their account and access the website b
 ***
 ### Steps
 LOG IN
-1) On the top Navigation bar there will be a log in button.
-2) Once added the correct information for your account you will be given access into Sneak Peek.
+1) On the top Navigation bar there will be a dropdown button under "Account".
+Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout", "Add Products", "Edit Listings", "Seller Earnings".
+2) You will click the log in option from that dropdown menu.
+Output: The Login Page will pop up.
+3) Once added the correct information for your account you will be given access into Sneak Peek.
+Output: You will be navigated back to the main page.
 
 LOG OUT
-1) On the top Navigation bar there will be a button to log out.
-2) Once clicked you have been successfully logged out of your account.
+1) On the top Navigation bar there will be a dropdown button under "Account".
+Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout", "Add Products", "Edit Listings", "Seller Earnings".
+2) Click the logout button.
+Output: A message has shown that you have been successfully logged out.
 
 
 ## User Story 3: Adding Products
@@ -274,10 +301,12 @@ Users can add products on the website for selling with the approval from the adm
 * Upon approval from the admin, the post shall immediately be moved from the pre-approved product database to the inventory database and posted on the website.
 ***
 ### Steps
-1) On the seller account on the top Navigation Bar there will be a tab to add products
-2) On this page you will be instructed to fill out the necessary information as well as an image of your product
-3) Once all the information is in you will hit the confirm button where you will be able to see your product on the main page
-
+1) On the top Navigation bar there will be a dropdown button under "Account".
+Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout", "Add Products", "Edit Listings", "Seller Earnings".
+2) Click "Add Products".
+Output: You will be directed to an "Add Products" page where you will be able to add all the information necessary.
+3) Click Add Product Button.
+Output: This will direct you back to the main page with a banner that will tell you that your product has been sucessfully added.
 
 ## User Story 4: Editing Product Details
 Users can edit information of their posted product on the website with approval from admin.
@@ -289,9 +318,14 @@ Users can edit information of their posted product on the website with approval 
 * The system shall allow the user to add/remove or edit product information of products.
 ***
 ### Steps
-1) Go to View listings on the top Navigation Bar under the Account dropdown menu
-2) You will see "Delete Listing" and "Update Listing" on each product you have added
-3) Click the "Update Listing" where you will be able to update and edit any and all information on the product.
+1) On the top Navigation bar there will be a dropdown button under "Account".
+Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout", "Add Product", "Edit Listings", "Seller Earnings".
+2) Click the "Edit Listing" Button.
+Output: You will be redirected to a page where you can see all your current listings and "Delete Listing" and "Edit Listing".
+3) Click "Edit Listing"
+Output: You will be redirected to a page for that product where you can edit specific details about the product.
+4) Click the Update Product button to confirm the changes.
+Output: The page refreshes with the edited information.
 
 
 
@@ -305,6 +339,9 @@ Users can receive payment for their products sold at the website.
 * The system shall allow the user to deposit the payment to their bank account.
 ***
 ### Steps
-1) On the seller account there will be a seller earnings tab
-2) when clicked you will be able to see all the earnings collected from the products sold
-3) Once the button at the bottom is clicked you will be able to collect the earnings that are in the wallet of the seller
+1) On the top Navigation bar there will be a dropdown button under "Account".
+Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout", "Add Product", "Edit Listings", "Seller Earnings".
+2) Click the "Seller Earnings" Button.
+Output: You will be redirected to the Seller's earnings page where you can see the products that have been purchased as well as the total earnings.
+2) Click "Collect Earnings"
+Output: Once clicked your earnings have been sent to your bank making the total go to $0.00.
