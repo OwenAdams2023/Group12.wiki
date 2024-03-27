@@ -107,11 +107,11 @@ New users can register for an account by putting in their information and their 
 ***
 ### Steps
 1) On the top Navigation Bar there is a tab called "Registration", click it.
-Output: Registration Page pulls out.
+    * Output: Registration Page pulls out.
 2) Change the account type to the appropriate account.
-Output: You should see a dropdown bar that says seller or buyer, here you will select buyer.
+    * Output: You should see a dropdown bar that says seller or buyer, here you will select buyer.
 3) Once onto the page fill out the correct information in order to register the account.
-Output: You have registered for the account and are pulled back to the main page.
+    * Output: You have registered for the account and are pulled back to the main page.
 
 
 ## User Story 2: Account Login/Logout
