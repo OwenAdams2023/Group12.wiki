@@ -55,8 +55,14 @@ Below are the test results for the seller's add product functionality (3 differe
 3) Seller attempts to add product, but enters a character value instead of integer values in the price field, which results in the user being notified that a correct price must be input.
 <img width="961" alt="SellerProducts_AddWithIncorrectPriceFormat" src="https://github.com/OwenAdams2023/Group12/assets/126014056/e235ad88-69c2-4f11-8cd0-349f68af70ae">
 
+### Collect Earnings
+Below are the test results for a logged in seller collecting earnings. The seller's displayed balance, after clicking the collect earnings button, reverts to 0 to show that the earnings are being "transferred".
+<img width="958" alt="Seller_CollectEarnings" src="https://github.com/OwenAdams2023/Group12/assets/126014056/fc86f84a-6f6c-4b6d-aa1b-3d5a3e448eb4">
 
 ### Edit Products
+Below are the test results for a logged in seller when they edit their listed products. For this test case, we tested the edit product quantity functionality.
+<img width="964" alt="SellerProducts_EditQuantity" src="https://github.com/OwenAdams2023/Group12/assets/126014056/5a67f7ac-9633-4372-bd0e-da61f7a3a55f">
+
 
 # Admin Test Cases
 ### Login
