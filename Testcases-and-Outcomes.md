@@ -36,6 +36,10 @@ Below are the test results for the logged in buyer updating their cart informati
 Below are the test results for the logged in buyer checking out their cart (purchasing items). This test case resulted in some errors in Katalon due to an issue with the card expiration date field being a dropdown field that katalon did not recognize.
 <img width="961" alt="BuyerCart_Checkout" src="https://github.com/OwenAdams2023/Group12/assets/126014056/9dd16406-01af-48af-bfe3-37d7d7065c54">
 
+### Return Order Request
+Below are the test results for the logged in buyer putting in a request for a return on one of their past orders. This is achieved through accessing the order list.
+<img width="961" alt="Buyer_ReturnOrder" src="https://github.com/OwenAdams2023/Group12/assets/126014056/ba9fe005-8b74-46f4-b281-02c7eda6b694">
+
 
 # Seller Test Cases (5 total)
 ### Login
