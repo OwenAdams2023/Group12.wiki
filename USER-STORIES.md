@@ -16,7 +16,20 @@ Admin can login securely using their registered credentials. The system should p
 * If authentication is unsuccessful, an error message will be displayed, and the user will be prompted to enter their information again.
 
 ### Steps
-TBD
+LOG IN
+
+1) On the top Navigation bar there will be a dropdown button under "Account".
+    * Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout".
+2) You will click the log in option from that dropdown menu.
+    * Output: The Login Page will pop up.
+3) Once added the correct information for your account you will be given access into Sneak Peek.
+    * Output: You will be navigated back to the main page.
+
+LOG OUT
+1) On the top Navigation bar there will be a dropdown button under "Account".
+    * Output: Dropdown bar with "Profile", "Order History", "User Info", "Logout".
+2) Click the logout button.
+    * Output: A message has shown that you have been successfully logged out.
 ***
 
 
