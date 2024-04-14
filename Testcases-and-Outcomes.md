@@ -78,6 +78,7 @@ Below is the test case results for the admin logging in using correct username a
 
 # Test Cases for Sprint 4
 
+## Buyer Test Cases
 ### Buyer Compare
 
 ## Admin Test Cases (4 Total)
