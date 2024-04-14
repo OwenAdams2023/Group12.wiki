@@ -1,4 +1,6 @@
-# Overall User Test Cases (2 total)
+# Test cases for Sprint 3
+
+## Overall User Test Cases (2 total)
 ### Login
 Below are the test results for incorrect user login (whether its seller, admin, or buyer), which are two test cases:
 1) Login with wrong name and password. On item 7, there was a dropdown banner that states "Wrong credentials, please try again", which makes the user try their login info again.
@@ -8,7 +10,7 @@ Below are the test results for incorrect user login (whether its seller, admin, 
 <img width="961" alt="UserLogin_WrongPW" src="https://github.com/OwenAdams2023/Group12/assets/126014056/5c08cf3d-a9ba-4e00-8a88-2987a7e9a46f">
 
 
-# Buyer Test Cases (7 total)
+## Buyer Test Cases (7 total)
 ### Login
 Below are the test results for the buyer loggin in using correct credentials.
 <img width="961" alt="BuyerLogin_CorrectNameAndPW" src="https://github.com/OwenAdams2023/Group12/assets/126014056/bf44e1af-6e03-4fc2-a85f-25fedf21ab35">
@@ -41,7 +43,7 @@ Below are the test results for the logged in buyer putting in a request for a re
 <img width="961" alt="Buyer_ReturnOrder" src="https://github.com/OwenAdams2023/Group12/assets/126014056/ba9fe005-8b74-46f4-b281-02c7eda6b694">
 
 
-# Seller Test Cases (5 total)
+## Seller Test Cases (5 total)
 ### Login
 Below is the test case results for the seller login using correct username and password
 <img width="962" alt="SellerLogin_CorrectNameAndPW" src="https://github.com/OwenAdams2023/Group12/assets/126014056/87bf1f86-36ec-416a-ab88-fcd54aad59fe">
@@ -68,7 +70,21 @@ Below are the test results for a logged in seller when they edit their listed pr
 <img width="964" alt="SellerProducts_EditQuantity" src="https://github.com/OwenAdams2023/Group12/assets/126014056/5a67f7ac-9633-4372-bd0e-da61f7a3a55f">
 
 
-# Admin Test Cases
+## Admin Test Cases
 ### Login
 Below is the test case results for the admin logging in using correct username and password.
 <img width="961" alt="AdminLogin_CorrectNameAndPW" src="https://github.com/OwenAdams2023/Group12/assets/126014056/75ba35e0-03f9-4a66-be84-f6c07dbbac23">
+
+
+# Test Cases for Sprint 4
+
+### Buyer Compare
+
+## Admin Test Cases (4 Total)
+### Account Approval
+
+### Account Denial
+
+### Product Approval
+
+### Product Denial
