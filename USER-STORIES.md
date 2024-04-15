@@ -48,7 +48,12 @@ Admin has the privilege to manage new accounts on the platform. They should be a
 * The system shall allow the admin to deny the creation of account by clicking the “Reject” button on the page.
 
 ### Steps
-TBD
+1) On the top Navigation bar there will be a dropdown button under "Account"
+    * Output: Dropdown bar with "Profile", "Account Approval", "Product Approval".
+2) You will click the Account Approval option from that dropdown menu.
+    * Output: Page with all accounts pending will pop up
+3) As Admin you will be able to click approve or deny accounts
+    * Output: Once approved or denied the account pending will disappear with the appropriate option.
 ***
 
 ## User Story 3: Approve Deny Products
@@ -67,9 +72,13 @@ Admin has privilege to manage posting of new products on the platform. They shou
 * The system shall immediately post the product listing on the website upon approval by the admin.
 
 ### Steps
-TBD
+1) On the top Navigation bar there will be a dropdown button under "Account"
+    * Output: Dropdown bar with "Profile", "Account Approval", "Product Approval".
+2) You will click the Product Approval option from that dropdown menu.
+    * Output: Page with all Products pending will pop up
+3) As Admin you will be able to click approve or deny accounts
+    * Output: Once approved or denied the Product pending will disappear and if approved will show up on the main page.
 ***
-
 
 ## User Story 4: Approve Deny Modifications
 
