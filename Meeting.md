@@ -126,7 +126,7 @@ Next Meeting
 * Completed testing
 * Reviewed Test document for submission
 
-#Sprint 4
+# Sprint 4
 ## **|| 04/5/24 || week 11 Meeting || Time: 19:30 -  20:00||** 
 * Went over what we are required to do for sprint 4
 * Integrated some more admin functions
