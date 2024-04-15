@@ -81,21 +81,21 @@ Below is the test case results for the admin logging in using correct username a
 ## Buyer Test Cases
 ### Buyer Compare
 Below are the test case results for the buyer compare functionality. I have attached a video that shows me running through the functionality so that the test case results can be explained a little better. This test case involves the buyer searching for an item, viewing the item that is selected by clicking "View Product", and then seeing the "Explore Similar Items" section below the view product page.
-<img width="953" alt="Buyer_Compare" src="https://github.com/OwenAdams2023/Group12/assets/126014056/5abc1e74-01b6-4e26-bdc5-99717b92a12b">
+<img width="953" alt="Buyer_Compare" src="https://github.com/OwenAdams2023/Group12/assets/126014056/b9ad4958-ab69-47b1-b626-d2234737823c">
 
 ## Admin Test Cases (4 Total)
 ### Account Approval
 Below are the test case results for the admin's approval of a new user account. The admin navigates to their dropdown menu on the navbar, selects the Account Approvals option, and then is directed to a page where they can Approve or Reject new account requests. In this test case, the admin selects the Approve option for a new account, and that account is then accepted.
-<img width="954" alt="Admin_ApproveAcc" src="https://github.com/OwenAdams2023/Group12/assets/126014056/1f0b45e3-c848-4373-ab15-a2dc3cdf79ef">
+<img width="954" alt="Admin_ApproveAcc" src="https://github.com/OwenAdams2023/Group12/assets/126014056/16273aab-ee51-4c25-bbc9-548877208a94">
 
 ### Account Denial
 Below are the test case results for the admin's denial of a new user account. The admin selects the Reject option instead of the Approve option, and then the account request is rejected, which does not allow that user to make an account. 
-<img width="953" alt="Admin_DenyAcc" src="https://github.com/OwenAdams2023/Group12/assets/126014056/996b831d-e751-4a11-ba96-df91a1cc4386">
+<img width="953" alt="Admin_DenyAcc" src="https://github.com/OwenAdams2023/Group12/assets/126014056/da26bc1e-7cc1-4636-b1cb-51a37bdb0db8">
 
 ### Product Approval
 Below are the test results for the admin's approval of a new product. The admin navigates to the dropdown menu on the navbar and selects the Product Approvals option, which then directs the admin to a new product approvals page where they can, similar to the account approvals, Approve or Reject new product requests from the sellers. In this case, the admin selects the Approve option, which approves the seller's request (the seller can see the newly approved product in their View Listings page in their account). Once approved, this product then appears on the homepage.
-<img width="956" alt="Admin_ApproveProduct" src="https://github.com/OwenAdams2023/Group12/assets/126014056/52dfb3f9-c9cc-4f0b-a409-b1239489428c">
+<img width="956" alt="Admin_ApproveProduct" src="https://github.com/OwenAdams2023/Group12/assets/126014056/acf49aef-de51-45e8-b1ba-7649c06e832d">
 
 ### Product Denial
 Below are the test results for the admin's rejection of a new product. The admin selects the Reject option on the Product Approvals page instead of the Approve option, which rejects the seller's new product request (the seller can see the newly rejected product in their View Listings page in their account).
-<img width="955" alt="Admin_DenyProduct" src="https://github.com/OwenAdams2023/Group12/assets/126014056/78791dd6-b0a0-4495-bb60-01d9e7f944e7">
+<img width="955" alt="Admin_DenyProduct" src="https://github.com/OwenAdams2023/Group12/assets/126014056/18fd910c-28ef-4c1c-b99b-8f304c630292">
