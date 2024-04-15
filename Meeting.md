@@ -109,7 +109,9 @@ Next Meeting
 
 * We will be testing as we go
 
-## **|| 03/18/24 || week 10 Meeting || Time: 19:30 -  21:25||** 
+## **|| 03/8-17/24 || SPRING BREAK || Time: N/A ||** 
+
+## **|| 03/18/24 || Week 10 Meeting || Time: 19:30 -  21:25||** 
 * Got caught up on everything we did over spring break
 * Got our base page for the store working, this includes...
     * Viewing items in the store
@@ -117,7 +119,7 @@ Next Meeting
     * Allowing only seller accounts to add products 
     * Buyers are only allowed to look at the store
 
-## **|| 03/22/24 || week 10 Meeting || Time: 19:30 -  22:30||** 
+## **|| 03/22/24 || Week 10 Meeting || Time: 19:30 -  22:30||** 
 * Fixed Bugs and integrated all of the functions properly
 * Added Navbar to all our pages as well as fixed things involving the cart
 * Worked on and completed testing and user story steps
