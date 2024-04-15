@@ -111,7 +111,7 @@ Next Meeting
 
 ## **|| 03/8-17/24 || SPRING BREAK || Time: N/A ||** 
 
-## **|| 03/18/24 || Week 10 Meeting || Time: 19:30 -  21:25||** 
+## **|| 03/18/24 || Week 10 Meeting || Time: 19:30 -  21:25 ||** 
 * Got caught up on everything we did over spring break
 * Got our base page for the store working, this includes...
     * Viewing items in the store
@@ -119,21 +119,21 @@ Next Meeting
     * Allowing only seller accounts to add products 
     * Buyers are only allowed to look at the store
 
-## **|| 03/22/24 || Week 10 Meeting || Time: 19:30 -  22:30||** 
+## **|| 03/22/24 || Week 10 Meeting || Time: 19:30 -  22:30 ||** 
 * Fixed Bugs and integrated all of the functions properly
 * Added Navbar to all our pages as well as fixed things involving the cart
 * Worked on and completed testing and user story steps
 
-## **|| 03/25/24 || Lab Meeting || Time: 18:30 -  19:45||** 
+## **|| 03/25/24 || Lab Meeting || Time: 18:30 -  19:45 ||** 
 * Completed testing
 * Reviewed Test document for submission
 
 # Sprint 4
-## **|| 04/5/24 || week 11 Meeting || Time: 19:30 -  20:00||** 
+## **|| 04/5/24 || week 11 Meeting || Time: 19:30 -  20:00 ||** 
 * Went over what we are required to do for sprint 4
 * Integrated some more admin functions
 
-## **|| 04/09/24 || Lab Meeting || Time: 18:30 -  19:20||** 
+## **|| 04/09/24 || Lab Meeting || Time: 18:30 -  19:20 ||** 
 * Finished up the Admin functions
 * Presented the Finished Sneak Peek
 * Started the Project Summary
