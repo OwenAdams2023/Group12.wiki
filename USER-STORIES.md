@@ -97,7 +97,12 @@ Admin has privilege to approve or deny the modifications made by the seller on p
 * The system shall immediately post the product listing on the website upon approval by the admin.
 
 ### Steps
-TBD
+1) On the top Navigation bar there will be a dropdown button under "Account"
+    * Output: Dropdown bar with "Profile", "Account Approval", "Product Approval", and "User Profiles".
+2) You will click the Product Approval option from that dropdown menu.
+    * Output: Page with all Products pending will pop up.
+3) As Admin you will be able to click approve or deny modifications.
+    * Output: Once approved or denied the Product pending will disappear and if approved will show up on the main page.
 ***
 
 
@@ -117,7 +122,10 @@ Admin has privilege to access the account information of both buyer and seller a
 * For buyer accounts, the admin shall further be able to see their order history.
 
 ### Steps
-TBD
+1) On the top Navigation bar there will be a dropdown button under "Account"
+    * Output: Dropdown bar with "Profile", "Account Approval", "Product Approval", and "User Profiles".
+2) You will click the User Profile option from that dropdown menu.
+    * Output: Page with all User profiles will pop up.
 ***
 
 
