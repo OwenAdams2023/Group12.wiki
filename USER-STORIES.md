@@ -352,7 +352,7 @@ Users can add products on the website for selling with the approval from the adm
 3) Click Add Product Button.
     * Output: This will direct you back to the main page with a banner that will tell you that your product has been sucessfully added.
 
-## User Story 4: Editing Product Details
+## User Story 4: Editing Product Details [ Accepted ]
 Users can edit information of their posted product on the website with approval from admin.
 
 **Functional Requirements:**
