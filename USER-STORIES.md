@@ -1,5 +1,5 @@
 # Admin
-## User Story 1 : User Login
+## User Story 1 : User Login [ Accepted ]
 
 Admin can login securely using their registered credentials. The system should perform authentication based on login information.
 
@@ -33,7 +33,7 @@ LOG OUT
 ***
 
 
-## User Story 2: Approve Deny Accounts
+## User Story 2: Approve Deny Accounts [ Accepted ]
 
 Admin has the privilege to manage new accounts on the platform. They should be able to view new account requests and approve or deny account creation.
 
@@ -56,7 +56,7 @@ Admin has the privilege to manage new accounts on the platform. They should be a
     * Output: Once approved or denied the account pending will disappear with the appropriate option.
 ***
 
-## User Story 3: Approve Deny Products
+## User Story 3: Approve Deny Products [ Accepted ]
 Admin has privilege to manage posting of new products on the platform. They should be able to view new product requests and approve or deny it.
 
 **Functional Requirements:**
@@ -80,7 +80,7 @@ Admin has privilege to manage posting of new products on the platform. They shou
     * Output: Once approved or denied the Product pending will disappear and if approved will show up on the main page.
 ***
 
-## User Story 4: Approve Deny Modifications
+## User Story 4: Approve Deny Modifications [ Accepted ]
 
 Admin has privilege to approve or deny the modifications made by the seller on product listings on the e-commerce website.
 
@@ -106,7 +106,7 @@ Admin has privilege to approve or deny the modifications made by the seller on p
 ***
 
 
-## User Story 5: Access Account Information
+## User Story 5: Access Account Information [ Accepted ]
 Admin has privilege to access the account information of both buyer and seller accounts on the e-commerce website.
 
 **Functional Requirements:**
@@ -131,7 +131,7 @@ Admin has privilege to access the account information of both buyer and seller a
 
 
 # Buyer
-## User Story 1: Account Registration
+## User Story 1: Account Registration [ Accepted ]
 New users can register for an account by putting in their information and their request will be sent to the admin for approval.
 
 **Functional Requirements:**
@@ -152,7 +152,7 @@ New users can register for an account by putting in their information and their 
 ***
 
 
-## User Story 2: Account Login/Logout
+## User Story 2: Account Login/Logout [ Accepted ]
 Users with approved accounts can login to their account and access the website by putting in their login information.
 
 **Functional Requirements:**
@@ -184,7 +184,7 @@ LOG OUT
 ***
 
 
-## User Story 3: Search Product
+## User Story 3: Search Product [ Accepted ]
 Users can search for products on the website using specific identifiers.
 
 **Functional Requirements:**
@@ -201,7 +201,7 @@ Users can search for products on the website using specific identifiers.
 ***
 
 
-## User Story 4: Compare Product
+## User Story 4: Compare Product [ Accepted ]
 Users can compare the price of similar products on the website that they are interested in.
 
 **Functional Requirements:**
@@ -215,7 +215,7 @@ Users can compare the price of similar products on the website that they are int
 ***
 
 
-## User Story 5: Buy Product
+## User Story 5: Buy Product [ Accepted ]
 Users can add products to the cart, remove products from the cart and checkout products that they want to buy from the cart.
 
 **Functional Requirements:**
@@ -246,7 +246,7 @@ Users can add products to the cart, remove products from the cart and checkout p
 ***
 
 
-## User Story 6: Return Product
+## User Story 6: Return Product [ Accepted ]
 Users can return the products they buy from the website and get a refund.
 
 **Functional Requirements:**
@@ -274,7 +274,7 @@ Users can return the products they buy from the website and get a refund.
 
 
 # Seller
-## User Story 1: Account Registration
+## User Story 1: Account Registration [ Accepted ]
 New users can register for an account by putting in their information and their request will be sent to the admin for approval.
 
 **Functional Requirements:**
@@ -295,7 +295,7 @@ New users can register for an account by putting in their information and their 
 ***
 
 
-## User Story 2: Account Login/Logout
+## User Story 2: Account Login/Logout [ Accepted ]
 Users with approved accounts can login to their account and access the website by putting in their login information.
 
 **Functional Requirements:**
@@ -329,7 +329,7 @@ LOG OUT
 ***
 
 
-## User Story 3: Adding Products
+## User Story 3: Adding Products [ Accepted ]
 Users can add products on the website for selling with the approval from the admin.
 
 **Functional Requirements:**
@@ -374,7 +374,7 @@ Users can edit information of their posted product on the website with approval 
 
 
 
-## User Story 5: Receive Payment
+## User Story 5: Receive Payment [ Accepted ]
 Users can receive payment for their products sold at the website.
 
 **Functionalities:**
